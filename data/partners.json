@@ -1,0 +1,16 @@
+{
+  "partners": [
+    {
+      "id": "travelpayouts",
+      "status": "pending_setup",
+      "enabled": false,
+      "links": []
+    },
+    {
+      "id": "chewy",
+      "status": "under_review",
+      "enabled": false,
+      "links": []
+    }
+  ]
+}
