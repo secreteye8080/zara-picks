@@ -3,8 +3,16 @@
     {
       "id": "travelpayouts",
       "status": "drive_code_committed_pending_verification",
-      "enabled": false,
-      "links": []
+      "enabled": true,
+      "links": [
+        {
+          "id": "airalo",
+          "category": "esim",
+          "url": "https://airalo.tpo.lv/3U6ngbjK",
+          "status": "user_generated_link_added",
+          "tracking_verified": false
+        }
+      ]
     },
     {
       "id": "chewy",
