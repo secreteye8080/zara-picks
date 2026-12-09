@@ -2,7 +2,7 @@
   "partners": [
     {
       "id": "travelpayouts",
-      "status": "pending_setup",
+      "status": "drive_code_committed_pending_verification",
       "enabled": false,
       "links": []
     },
