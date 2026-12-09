@@ -11,6 +11,39 @@
           "url": "https://airalo.tpo.lv/3U6ngbjK",
           "status": "user_generated_link_added",
           "tracking_verified": false
+        },
+        {
+          "id": "yesim",
+          "category": "esim",
+          "url": "https://yesim.tpo.lv/X87zvWJ9",
+          "status": "user_generated_promo_link_added",
+          "tracking_verified": false
+        },
+        {
+          "id": "gigsky",
+          "category": "esim",
+          "url": "https://gigsky.tpo.lv/dTaKVYmY",
+          "status": "user_generated_promo_link_added",
+          "tracking_verified": false
+        },
+        {
+          "id": "airhelp",
+          "category": "travelpass",
+          "url": "https://airhelp.tpo.lv/Bl1WxPyh",
+          "status": "user_generated_promo_link_added",
+          "tracking_verified": false
+        }
+      ],
+      "widgets": [
+        {
+          "id": "airalo",
+          "url": "https://tpwidg.com/content?trs=613903&shmarker=819085.airalo-widget&locale=en&powered_by=true&color_button=%2312634f&color_focused=%2312634f&secondary=%23FFFFFF&dark=%2311100f&light=%23FFFFFF&special=%23C4C4C4&border_radius=15&plain=false&no_labels=true&promo_id=8588&campaign_id=541",
+          "tracking_verified": false
+        },
+        {
+          "id": "aviasales",
+          "url": "https://tpwidg.com/content?currency=usd&trs=613903&shmarker=819085.aviasales-widget&show_hotels=true&powered_by=true&locale=en&searchUrl=www.aviasales.com%2Fsearch&primary_override=%2312634f&color_button=%2312634f&color_icons=%2332a8dd&dark=%2311100f&light=%23FFFFFF&secondary=%23FFFFFF&special=%23C4C4C4&color_focused=%2312634f&border_radius=15&no_labels=&plain=false&promo_id=7879&campaign_id=100",
+          "tracking_verified": false
         }
       ]
     },
