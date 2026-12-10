@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://deals.gafraz.com/sitemap.xml
